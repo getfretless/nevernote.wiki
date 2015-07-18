@@ -13,7 +13,7 @@ get 'sign_up' => 'users#new'
 Add a link to this new route to the header in our layout:
 
 _app/views/layouts/application.html.erb_
-```ruby
+```html+erb
 <header>
   <div class="well">
     Nevernote
@@ -80,7 +80,7 @@ end
 Create the view for the sign up page:
 
 _app/views/users/new.html.erb_
-```ruby
+```html+erb
 <h3>Sign Up for Nevernote</h3>
 <%= form_for @user do |f| %>
   <p>
@@ -121,7 +121,7 @@ HAML:
 We don't need the sidebar on the sign up page. In fact, let's use an entirely different layout.
 
 _app/views/layouts/landing.html.erb_
-```erb
+```html+erb
 <!DOCTYPE html>
 <html>
 <head>

@@ -17,7 +17,7 @@ In this case, we want to handle any click events that occur on list items that a
 JavaScript is unaware of Rails routing. Rather than hardcoding the `page_path` within JavaScript, let's add the path as a data attribute to the list items.
 
 _app/views/notes/_list.html.erb_
-```erb
+```html+erb
 <% if notes.present? %>
   <ul id="notes">
     <% notes.each do |note| %>

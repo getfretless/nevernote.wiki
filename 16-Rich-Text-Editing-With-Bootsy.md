@@ -41,7 +41,7 @@ Bootsy.setup do |config|
 
 To use a Bootsy editor in place of a textarea, we simply replace the `text_area` helper with the `bootsy_area` helper.
 
-```erb
+```html+erb
 <%= form_for @note do |f| %>
   <p>
     <%= f.text_field :title %>
@@ -72,7 +72,7 @@ Don't forget to restart your server before checking it out in a browser. If you 
 
 Let's add placeholder text to both the `title` and `body_html` fields.
 
-```erb
+```html+erb
 <%= form_for @note do |f| %>
   <p>
     <%= f.text_field :title, placeholder: t('note.placeholder.title') %>
@@ -124,7 +124,7 @@ end
 
 We'll call the helper from our partial, passing in the form object (_i.e._ the note instance).
 
-```erb
+```html+erb
 <%= f.text_field :title, placeholder: 'Title your note', autofocus: title_autofocus?(f.object) %>
 ```
 

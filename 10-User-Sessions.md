@@ -33,7 +33,7 @@ end
 Let's make a login form to go with it.
 
 _app/views/sessions/new.html.erb_
-```erb
+```html+erb
 <h3>Sign In</h3>
 <%= form_for @user, url: sessions_path do |f| %>
   <p>
@@ -157,7 +157,7 @@ end
 
 Now let's add a logout link to the `application` layout. It will need to use the `DELETE` HTTP method.
 
-```erb
+```html+erb
 <header>
   <div class="well">
     Nevernote
@@ -192,7 +192,7 @@ HAML:
 Let's go back to our sign up page and add a link to the login page.
 
 _app/views/users/new.html.erb_
-```erb
+```html+erb
 <h3>Sign Up for Nevernote</h3>
 <%= form_for @user do |f| %>
   <p>
@@ -238,7 +238,7 @@ Notice that last line of HAML. We can use ruby string interpolation inline with 
 Let's make a link in the other direction too. Edit the login page (`sessions/new`).
 
 _app/views/sessions/new.html.erb_
-```erb
+```html+erb
 <h3>Sign In</h3>
 <%= form_for @user, url: sessions_path do |f| %>
   <p>

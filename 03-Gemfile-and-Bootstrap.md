@@ -24,6 +24,30 @@ end
 gem 'rails_12factor', group: :production
 ```
 
+If you'd like to use HAML rather than ERB, include the HAML gem. All examples in this wiki are provided in both ERB and HAML.
+
+```ruby
+source 'https://rubygems.org'
+ruby '2.2.2'
+gem 'rails', '4.2.3'
+gem 'pg'
+gem 'sass-rails', '~> 5.0.0.beta1'
+gem 'uglifier', '>= 1.3.0'
+gem 'coffee-rails', '~> 4.1.0'
+gem 'jquery-rails', '~> 4.0.0.beta2'
+gem 'jbuilder', '~> 2.0'
+gem 'bcrypt', '~> 3.1.7'
+gem 'bootstrap-sass'
+gem 'haml'
+group :development, :test do
+  gem 'byebug'
+  gem 'web-console', '~> 2.0.0.beta4'
+  gem 'quiet_assets'
+  gem 'pry-rails'
+end
+gem 'rails_12factor', group: :production
+```
+
 Let's run Bundler to get these gems installed.
 ```shell
 bundle

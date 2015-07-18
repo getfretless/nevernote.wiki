@@ -25,7 +25,7 @@ end
 Create the views for `new` and `edit`, each rendering a form partial.
 
 _app/views/notes/new.html.erb_ and _app/views/notes/edit.html.erb_
-```erb
+```html+erb
 <%= render 'form', note: @note %>
 ```
 
@@ -37,7 +37,7 @@ HAML:
 The form partial needs to include a text field for `title` and a textarea for `body_html`.
 
 _app/views/notes/_form.html.erb_
-```erb
+```html+erb
 <%= form_for note do |f| %>
   <p>
     <%= f.text_field :title %>

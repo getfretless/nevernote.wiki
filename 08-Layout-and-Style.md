@@ -33,7 +33,7 @@ end
 
 Edit `application.html.erb` as follows:
 
-```erb
+```html+erb
 <!DOCTYPE html>
 <html>
 <head>

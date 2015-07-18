@@ -19,7 +19,7 @@ end
 We'll use this instance variable in a partial.
 
 _app/views/notes/_list.html.erb_
-```erb
+```html+erb
 <% if notes.present? %>
   <ul id="notes">
     <% notes.each do |note| %>
@@ -44,7 +44,7 @@ _app/views/notes/_list.html.erb_
 Let's render this partial in the sidebar in the `application` layout, which only logged in users will ever see. We'll get rid of the `<div class="well">` element while we're at it.
 
 _app/views/layouts/application.html.erb_
-```erb
+```html+erb
 <nav id="sidebar">
   <%= render 'notes/list', notes: @notes %>
 </nav>
