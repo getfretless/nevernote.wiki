@@ -128,6 +128,11 @@ We'll call the helper from our partial, passing in the form object (_i.e._ the n
 <%= f.text_field :title, placeholder: 'Title your note', autofocus: title_autofocus?(f.object) %>
 ```
 
+HAML:
+```haml
+= f.text_field :title, placeholder: 'Title your note', autofocus: title_autofocus?(f.object)
+```
+
 Does everything look good? Commit!
 
 ### [[Next: Body Text and Sanitized HTML|16b Body Text and Sanitized HTML]]
