@@ -5,16 +5,16 @@ Now that we've committed our basic, empty project, let's add a few gems that wil
 *Gemfile*
 ```ruby
 source 'https://rubygems.org'
-ruby '2.2.2'
+ruby '2.2.3'
 gem 'rails', '4.2.4'
 gem 'pg'
-gem 'sass-rails', '~> 5.0.0.beta1'
+gem 'sass-rails', '~> 5.0'
 gem 'uglifier', '>= 1.3.0'
 gem 'coffee-rails', '~> 4.1.0'
-gem 'jquery-rails', '~> 4.0.0.beta2'
+gem 'jquery-rails'
 gem 'jbuilder', '~> 2.0'
 gem 'bcrypt', '~> 3.1.7'
-gem 'bootstrap-sass'
+gem 'bootstrap-sass', '~> 3.3.5.1'
 group :development, :test do
   gem 'byebug'
   gem 'web-console', '~> 2.0.0.beta4'
@@ -28,16 +28,16 @@ If you'd like to use HAML rather than ERB, include the HAML gem. All examples in
 
 ```ruby
 source 'https://rubygems.org'
-ruby '2.2.2'
+ruby '2.2.3'
 gem 'rails', '4.2.4'
 gem 'pg'
-gem 'sass-rails', '~> 5.0.0.beta1'
+gem 'sass-rails', '~> 5.0'
 gem 'uglifier', '>= 1.3.0'
 gem 'coffee-rails', '~> 4.1.0'
-gem 'jquery-rails', '~> 4.0.0.beta2'
+gem 'jquery-rails'
 gem 'jbuilder', '~> 2.0'
 gem 'bcrypt', '~> 3.1.7'
-gem 'bootstrap-sass'
+gem 'bootstrap-sass', '~> 3.3.5.1'
 gem 'haml'
 group :development, :test do
   gem 'byebug'
@@ -63,7 +63,7 @@ Let's keep `application.css` as nothing more than a manifest for requiring other
  */
 ```
 
-That statement requires all other stylesheets (alphabetically) in the current directory and all subdirectories, and compliles them down to a single `application.css` file in production.
+That statement requires all other stylesheets (alphabetically) in the current directory and all subdirectories, and compiles them down to a single `application.css` file in production.
 
 If you need the stylesheets loaded in a particular order, then you'll want to remove the `require_tree .` line, and require each file explicitly like so:
 

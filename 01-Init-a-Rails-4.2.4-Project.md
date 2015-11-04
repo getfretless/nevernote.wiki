@@ -1,8 +1,8 @@
 ## Create a new Rails project
 
 ```shell
-$ rvm install 2.2.2
-$ rvm use 2.2.2
+$ rvm install 2.2.3
+$ rvm use 2.2.3
 $ gem install rails --version '4.2.4'
 $ rails new nevernote -d postgresql
 $ cd nevernote

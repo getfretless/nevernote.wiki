@@ -26,14 +26,14 @@ $ RAILS_ENV=test bin/setup
 Add the Ruby version to the `Gemfile` and check the Rails version.
 
 ```ruby
-ruby '2.2.2'
+ruby '2.2.3'
 gem 'rails', '4.2.4'
 ```
 
 And add a `.ruby-version` file to match.
 
 ```shell
-echo '2.2.2' > .ruby-version
+echo '2.2.3' > .ruby-version
 ```
 Re-navigate to the current directory to make sure your Ruby switcher (RVM/Rbenv/Chruby) picks it up.
 
