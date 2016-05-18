@@ -8,7 +8,7 @@ Looking back at [Mutant Registration](https://github.com/getfretless/mutant-regi
 
 If viewing JSON in a web browser is something you do often, try installing [JSON Formatter](https://chrome.google.com/webstore/detail/bcjindcccaagfpapjjmafapmmgkkhgoa) for Chrome.
 
-If you take a look back at the scaffolded `chirps_controller.rb` in Mutant Registration, you'll notice that the `create`, `update`, and `destroy` actions each have a `respond_to` block, and some of the actions have `.json.jbuilder` views.
+If you take a look back at the scaffolded `mutants_controller.rb` in Mutant Registration, you'll notice that the `create`, `update`, and `destroy` actions each have a `respond_to` block, and some of the actions have `.json.jbuilder` views.
 
 Let's take a look at the source in [Mutant Registration](https://github.com/getfretless/mutant-registration) for a minute to see what it's doing.
 
